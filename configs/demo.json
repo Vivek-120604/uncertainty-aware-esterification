@@ -1,0 +1,8 @@
+{
+  "initial": 4,
+  "budget": 12,
+  "seeds": [0, 1, 2],
+  "max_interval_width": 0.6,
+  "bootstrap_seed": 2026,
+  "bootstrap_samples": 1000
+}
