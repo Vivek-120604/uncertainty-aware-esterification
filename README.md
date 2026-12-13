@@ -4,6 +4,19 @@ A simulation-first final-year research project. The implemented case is an **arb
 
 **Hypothesis.** Compared with the same SFT predictor used without gating, accepting its highest-scoring candidate among the top eight BO candidates only when its validation-calibrated predictive interval is sufficiently narrow and its nearest-training-point distance is below a validation-derived threshold, otherwise using constrained GP Bayesian optimization (BO), reduces final simple regret on held-out study groups under distribution shift. The competing possibility is that the gate rejects useful proposals, or does not protect against confident errors. This is a proposed hypothesis, not an established result or a claim of first use. See [protocol](docs/PROTOCOL.md) and [literature](docs/LITERATURE.md).
 
+## Local language model fine-tuning
+
+This workflow fine-tunes the pretrained [SmolLM2-135M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct) model with LoRA on a CPU or on Apple Silicon’s built-in GPU. It saves the adapter, compares the frozen base model with the adapted model on the same held-out study groups, and runs the original matched-budget benchmark. Python 3.10–3.13 is recommended with the pinned PyTorch version. A first run downloads the model and tokenizer. On an Apple Silicon Mac, add `--device mps` to use the built-in GPU. For an offline run, pass `--model-dir /path/to/pinned/snapshot`.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -r requirements-local.txt
+./run_local_sft.sh
+```
+
+The trained adapter and results from the completed run are in [results/local-sft](results/local-sft/README.md). The training target is one model token corresponding to a yield bin (0.0 to 1.0 in increments of 0.1). Both versions score the same 11 tokens, using their conditional distribution to compute the mean and spread. The prediction file also records total probability mass on those answer tokens to show how much the restriction affects the base model. Spread is calibrated on separate validation groups. This run measures performance on the synthetic simulator.
+
 ## CPU quick start
 
 Python 3.10+; from this directory:
@@ -21,7 +34,7 @@ python -m esteropt.cli benchmark --config configs/demo.json --data work/syntheti
 python -m unittest discover -s tests -v
 ```
 
-The demo deliberately uses the **same hand-coded mock predictions** for both LLM arms, so these labels in its output exercise software paths only; they are not pretrained/SFT results and cannot test the hypothesis. The generator exposes its own artificial relationship to that mock predictor. `work/demo/trace.csv`, `runs.csv`, `summary.json`, and `manifest.json` are generated locally. No results are supplied or claimed. Calibrate only on validation tasks, then lock the interval-width gate, OOD threshold, model and config before testing.
+The demo deliberately uses the **same hand-coded mock predictions** for both LLM arms, so these labels in its output exercise software paths only; they are not pretrained/SFT results and cannot test the hypothesis. The generator exposes its own artificial relationship to that mock predictor. `work/demo/trace.csv`, `runs.csv`, `summary.json`, and `manifest.json` are generated locally. Results for the separate local language model run are linked above. Calibrate only on validation tasks, then lock the interval-width gate, OOD threshold, model and config before testing.
 
 ## Actual LLM workflow (optional CUDA GPU)
 

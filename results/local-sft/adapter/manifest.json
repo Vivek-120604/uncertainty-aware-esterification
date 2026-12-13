@@ -1,0 +1,46 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "data_sha256": "ea685c005d36f785fbb08f8290499312f8e20970ed9f5a78fe57aad781060abf",
+  "device": "mps",
+  "seed": 42,
+  "torch": "2.8.0",
+  "transformers": "4.49.0",
+  "batch_size": 16,
+  "threads": 4,
+  "labels": {
+    "A": 0.0,
+    "B": 0.1,
+    "C": 0.2,
+    "D": 0.3,
+    "E": 0.4,
+    "F": 0.5,
+    "G": 0.6,
+    "H": 0.7,
+    "I": 0.8,
+    "J": 0.9,
+    "K": 1.0
+  },
+  "layers": 8,
+  "rank": 8,
+  "scale": 2,
+  "learning_rate": 0.001,
+  "epochs": 2,
+  "train_rows": 768,
+  "train_groups": 12,
+  "trainable_parameters": 122880,
+  "adapter_sha256": "1fbab49136b5207e72ee90c6043ebe41e44d1ec0c27a6712cf02013ddfa2d28c",
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 48,
+      "train_loss": 2.415226064622402
+    },
+    {
+      "epoch": 2,
+      "steps": 48,
+      "train_loss": 1.9906384870409966
+    }
+  ],
+  "loaded_from_local_snapshot": true
+}
