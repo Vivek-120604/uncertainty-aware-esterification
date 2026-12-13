@@ -1,0 +1,9 @@
+{
+  "alpha": 0.1,
+  "residual_multiplier": 2.734745295895684,
+  "ood_threshold": 0.04823600000000003,
+  "ood_quantile": 0.95,
+  "validation_tasks": 12,
+  "data_sha256": "ea685c005d36f785fbb08f8290499312f8e20970ed9f5a78fe57aad781060abf",
+  "predictions_sha256": "0049484b6c667f05b026565bbc8869339ea4faff6d0d99cdfbe71ba45a0d8b95"
+}

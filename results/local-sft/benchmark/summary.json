@@ -1,0 +1,62 @@
+{
+  "random": {
+    "mean_best": 0.6777460833333334,
+    "mean_regret": 0.18734408333333333,
+    "mean_auc_best": 0.5674998271604941,
+    "mean_fallback_rate": 0.0,
+    "paired_best_minus_bo": -0.17776244444444447,
+    "paired_task_bootstrap_95_ci": [
+      -0.20761229930555558,
+      -0.14241529861111113
+    ]
+  },
+  "bo": {
+    "mean_best": 0.8555085277777779,
+    "mean_regret": 0.009581638888888886,
+    "mean_auc_best": 0.6767943518518518,
+    "mean_fallback_rate": 0.0,
+    "paired_best_minus_bo": 0.0,
+    "paired_task_bootstrap_95_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "pretrained_ungated": {
+    "mean_best": 0.7979283888888888,
+    "mean_regret": 0.06716177777777778,
+    "mean_auc_best": 0.6872874660493825,
+    "mean_fallback_rate": 0.0,
+    "paired_best_minus_bo": -0.05758013888888891,
+    "paired_task_bootstrap_95_ci": [
+      -0.1011991548611111,
+      -0.011265078472222252
+    ]
+  },
+  "sft_ungated": {
+    "mean_best": 0.8589530555555557,
+    "mean_regret": 0.006137111111111115,
+    "mean_auc_best": 0.7322699290123458,
+    "mean_fallback_rate": 0.0,
+    "paired_best_minus_bo": 0.0034445277777777708,
+    "paired_task_bootstrap_95_ci": [
+      -0.00847220833333334,
+      0.02100861111111112
+    ]
+  },
+  "sft_gated": {
+    "mean_best": 0.8555085277777779,
+    "mean_regret": 0.009581638888888886,
+    "mean_auc_best": 0.6767943518518518,
+    "mean_fallback_rate": 1.0,
+    "paired_best_minus_bo": 0.0,
+    "paired_task_bootstrap_95_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "calibration_diagnostics": {
+    "point_coverage": 0.9986979166666666,
+    "simultaneous_task_coverage": 0.9166666666666666,
+    "mean_interval_width": 1.034198460184809
+  }
+}

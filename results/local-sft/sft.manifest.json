@@ -1,0 +1,14 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "data_sha256": "ea685c005d36f785fbb08f8290499312f8e20970ed9f5a78fe57aad781060abf",
+  "device": "cpu",
+  "seed": 42,
+  "batch_size": 16,
+  "threads": 4,
+  "torch": "2.8.0",
+  "transformers": "4.49.0",
+  "predictions_sha256": "0049484b6c667f05b026565bbc8869339ea4faff6d0d99cdfbe71ba45a0d8b95",
+  "adapter_sha256": "1fbab49136b5207e72ee90c6043ebe41e44d1ec0c27a6712cf02013ddfa2d28c",
+  "loaded_from_local_snapshot": true
+}

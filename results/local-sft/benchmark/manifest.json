@@ -1,0 +1,26 @@
+{
+  "config": {
+    "initial": 4,
+    "budget": 12,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "max_interval_width": 0.6,
+    "bootstrap_seed": 2026,
+    "bootstrap_samples": 1000
+  },
+  "data_sha256": "ea685c005d36f785fbb08f8290499312f8e20970ed9f5a78fe57aad781060abf",
+  "pretrained_sha256": "a28b00ef4e1bbf0fb544e9d38dfb74cdb0978f7f723f70cccf71f35836e016b7",
+  "sft_sha256": "0049484b6c667f05b026565bbc8869339ea4faff6d0d99cdfbe71ba45a0d8b95",
+  "calibration_sha256": "9a0063bf9ccfeb137162d6e0905a6e54914c5dd1bb4387bde722576d2467a8ba",
+  "python": "3.13.2 (v3.13.2:4f8bb3947cf, Feb  4 2025, 11:51:10) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.5.2",
+    "scipy": "1.16.2",
+    "scikit-learn": "1.4.1.post1"
+  },
+  "note": "Simulation if synthetic input; prediction provenance must be recorded separately."
+}

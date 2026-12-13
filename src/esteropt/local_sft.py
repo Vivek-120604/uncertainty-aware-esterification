@@ -95,6 +95,8 @@ def predict(model, tokenizer, rows, batch_size, label_ids, device):
                 "task_id": row["task_id"], "candidate_id": row["candidate_id"],
                 "mean": mean, "spread": spread, "label_mass": float(label_mass),
             })
+        if len(predictions) % (20 * batch_size) == 0:
+            print(f"Scored {len(predictions)} of {len(rows)} candidates", flush=True)
     return predictions
 
 

@@ -1,0 +1,30 @@
+{
+  "validation": {
+    "candidates": 768,
+    "groups": 12,
+    "base": {
+      "mean_absolute_error": 0.14548636019360642,
+      "rmse": 0.1864215686494407,
+      "mean_answer_token_mass": 0.23614167055347934
+    },
+    "sft": {
+      "mean_absolute_error": 0.15044594381511645,
+      "rmse": 0.18042053086189466,
+      "mean_answer_token_mass": 0.9913903086756667
+    }
+  },
+  "test": {
+    "candidates": 768,
+    "groups": 12,
+    "base": {
+      "mean_absolute_error": 0.14418554835688904,
+      "rmse": 0.18479388645468856,
+      "mean_answer_token_mass": 0.235133946465794
+    },
+    "sft": {
+      "mean_absolute_error": 0.14799622547086344,
+      "rmse": 0.1785039064755602,
+      "mean_answer_token_mass": 0.9913921699238321
+    }
+  }
+}

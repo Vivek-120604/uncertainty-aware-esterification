@@ -1,0 +1,9 @@
+{
+  "contrast": "gated minus ungated final regret; negative favors gating",
+  "groups": 12,
+  "difference": 0.0034445277777777708,
+  "group_bootstrap_95_ci": [
+    -0.008519333333333342,
+    0.0210086111111111
+  ]
+}
